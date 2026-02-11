@@ -1,0 +1,4 @@
+cp /D:/beamng/baloni.png .
+git add baloni.png
+git commit -m "Add image"
+git push origin main
